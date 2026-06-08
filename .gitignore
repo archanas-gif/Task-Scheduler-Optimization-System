@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Output Files (Generated at Runtime)
+outputs/*.csv
+outputs/*.txt
+outputs/*.png
+
+# Keep outputs folder in Git
+!outputs/.gitkeep
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Python Environment Files
+.python-version
+
+# Coverage Reports
+.coverage
+htmlcov/
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/

@@ -1,0 +1,7 @@
+Task,Priority,Deadline,ExecutionTime,Profit
+Review,2,3,1,40
+Coding,5,4,2,100
+Documentation,3,5,1,60
+Testing,4,6,2,80
+Deployment,5,8,2,120
+Database Migration,2,4,3,90
